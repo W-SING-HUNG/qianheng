@@ -112,8 +112,8 @@ node scripts/screenshot.mjs   # 可选：生成 docs/qa/screenshots/ 验收截�
   </tr>
   <tr>
     <td width="50%">
-      <img src="docs/qa/screenshots/20-share-card.png" alt="脱敏分享卡"><br>
-      <sub>脱敏分享卡：只展示分数、等级、统计与脱敏摘要</sub>
+      <img src="docs/qa/screenshots/15-report-risk-card.png" alt="风险卡详情"><br>
+      <sub>风险卡详情：条款原文、风险说明、潜在后果、修订建议与协商要点</sub>
     </td>
     <td width="50%">
       <img src="docs/qa/screenshots/11-wizard.png" alt="新建体检"><br>
