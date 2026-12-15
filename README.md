@@ -276,7 +276,7 @@ node scripts/screenshot.mjs   # 可选：生成 docs/qa/screenshots/ 验收截�
 - 环境要求：Node.js ≥ 22.12、npm 10；PDF 导出与端到端测试需要本机 Chrome 或 Edge。
 - 本地运行：`npm ci && npm run build && npm start`。
 - 代码检查：`npm run verify`（类型检查 + 单元测试）；`npm run test:e2e` 运行端到端流程。
-- 提交问题、功能建议或代码改动，请阅读 [`CONTRIBUTING.md`](CONTRIBUTING.md)。
+- 提交问题、功能建议或代码改动，请阅读 [`CONTRIBUTING.md`](CONTRIBUTING.md) 与 [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md)。
 - 发现安全问题，请按 [`SECURITY.md`](SECURITY.md) 中的私有渠道报告，不要公开提交漏洞细节。
 
 ### 公开文档索引
@@ -288,6 +288,7 @@ node scripts/screenshot.mjs   # 可选：生成 docs/qa/screenshots/ 验收截�
 | [`docs/LEGAL-SOURCES.md`](docs/LEGAL-SOURCES.md) | 法规与司法解释清单 |
 | [`docs/qa/screenshots/`](docs/qa/screenshots/) | 桌面与移动端验收截图 |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | 贡献流程与代码规范 |
+| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | 贡献者行为准则 |
 | [`SECURITY.md`](SECURITY.md) | 安全政策与漏洞报告方式 |
 | [`CHANGELOG.md`](CHANGELOG.md) | 版本变更记录 |
 
