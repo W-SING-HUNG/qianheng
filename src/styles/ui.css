@@ -1,0 +1,149 @@
+/* Shared component-specific styles (Logo, ScoreRing, LegalBasis) */
+
+.qh-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  line-height: 1;
+  user-select: none;
+}
+.qh-logo-mark {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  flex: none;
+}
+.qh-logo-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.qh-logo-cn {
+  font-family: var(--font-serif);
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--ink);
+  line-height: 1;
+}
+.qh-logo-en {
+  font-family: var(--font-sans);
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.26em;
+  color: var(--muted);
+  line-height: 1;
+}
+.qh-logo-light .qh-logo-cn {
+  color: var(--cream);
+}
+.qh-logo-light .qh-logo-en {
+  color: var(--cream-muted);
+}
+.qh-logo-sm .qh-logo-mark {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+}
+.qh-logo-sm .qh-logo-cn {
+  font-size: 18px;
+}
+.qh-logo-lg .qh-logo-mark {
+  width: 44px;
+  height: 44px;
+  border-radius: 11px;
+}
+.qh-logo-lg .qh-logo-cn {
+  font-size: 26px;
+}
+
+/* ScoreRing */
+.score-ring {
+  position: relative;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.score-ring svg {
+  display: block;
+}
+.score-ring-inner {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 2px;
+}
+.score-ring-num {
+  font-family: var(--font-serif);
+  font-size: 54px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+.score-ring-unit {
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  font-weight: 500;
+}
+.score-ring-grade {
+  margin-top: 7px;
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 10px;
+  border-radius: 99px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.score-ring-caption {
+  margin-top: 4px;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+/* Legal basis */
+.legal-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.legal-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  font-size: 12.5px;
+  line-height: 1.65;
+}
+.legal-cite {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 700;
+  color: var(--ink);
+  font-size: 12.5px;
+}
+.legal-cite svg {
+  color: var(--cinnabar);
+  flex: none;
+}
+.legal-gist {
+  color: var(--ink-3);
+}
+.legal-eff {
+  color: var(--muted-2);
+  font-size: 11.5px;
+}
+.legal-inline {
+  font-size: 12px;
+  color: var(--muted);
+}

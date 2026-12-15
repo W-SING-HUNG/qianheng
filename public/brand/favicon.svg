@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="2" y="2" width="60" height="60" rx="13" fill="#C4472D"/>
+  <rect x="7.5" y="7.5" width="49" height="49" rx="8.5" fill="none" stroke="#F8F1E4" stroke-width="1.6" opacity="0.78"/>
+  <text x="32" y="45.5" text-anchor="middle" font-family="'Noto Serif SC','STSong','Songti SC','SimSun',serif" font-size="37" font-weight="700" fill="#FBF6EC">衡</text>
+</svg>
